@@ -4,12 +4,12 @@
 journey
     title ABC Jobs
     section Sprint 1
-      Make tea: 5: Me
-      Go upstairs: 3: Me
+      Make tea: 5: Roberto
+      Go upstairs: 3: Camilo
       Do work: 1: Me, Cat
     section Sprint 2
-      Go downstairs: 5: Me
-      Sit down: 3: Me
+      Go downstairs: 5: Daniela
+      Sit down: 3: Cristian
     section Sprint 3
       Go downstairs: 5: Me
       Sit down: 3: Me
