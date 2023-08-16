@@ -1,4 +1,4 @@
-# EDT/WSB
+# Estructura de División del Trabajo
 
 <!---
 ```
@@ -24,7 +24,7 @@
 ![your-UML-diagram-name](http://www.plantuml.com/plantuml/png/NP31IiKm44Ntxoj6t7KXlDTMSDTQH73bmfrqCPbSCKXJIAQAt-Kd-6EELGmngvF9kPSaGrPE-kRouKoViO0MLgJ0X-Rn_CcvZZ7JU3tHtMfAOqFNYaSxqosoXi-FI1uqRegeGLY-9wOrzC3vXOu5JtjO14xwEdoVrdU8hhd8hU4VNnohtQbeNS5-h_SGXwwkdpZwuFcdtzu4VyMNjN8JDU4rPELVnvR8_rjkS7O-87hxhIy0)
 
 
-## Test Journey
+# Test Journey
 
 ```mermaid
 journey
