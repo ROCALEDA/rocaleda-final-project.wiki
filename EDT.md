@@ -70,6 +70,4 @@ classDiagram
 
 # UML
 
-```
 ![your-UML-diagram-name](http://www.plantuml.com/plantuml/png/ZP2nJiDG34NtV8NdRF05fR1K0gdGeRDvkMrCykp8Ta3yFGr15MCdIzQHZ-_THBBdrtiqCOXEx5ofcbhftIeeVKRJqdOEKKJGtgqiyyKwZAFecOxRGzEszCopbfwo1qrk7oXvsRRqQ7KQaQ13ye3UnWvERmYmb_wNsAcay4Yx1QpGv1HJse-iozqdX9oLffu32x-QoKxq4BlhFuYhgMlQcx2x6xdxrGgEsR5I4_naNbaBg29TIgnHEcZAwPjUPoa37KMZ-T-1gDed9_xIRA3TfVWV)
-``` 
