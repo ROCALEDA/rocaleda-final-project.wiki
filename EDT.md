@@ -3,34 +3,25 @@
 <!---
 ```
 @startwbs
-<style>
-wbsDiagram {
-  .green {
-      BackgroundColor green
-      FontColor white
-      Bold strong
-  }
-}
-</style>
 !theme materia
-* ABC Jobs <<green>>
-**[#ADD1B2] Gestión de Autenticación
+*[#fbb4ae] ABC Jobs
+**[#b3cde3] Gestión de Autenticación
 *** Task 1
 *** Task 2
-**[#E3664A] Gestión de Proyectos
+**[#ccebc5] Gestión de Proyectos
 *** Task 3
 **** Task 3.1
 **** Task 3.2
 *** Task 4
 *** Task 5
-**[#A9DCDF] Gestión de Candidatos
-**[#B4A7E5] Gestión de Entrevistas
-**[#EB937F] Gestión de Pruebas
+**[#decbe4] Gestión de Candidatos
+**[#fed9a6] Gestión de Entrevistas
+**[#ffffcc] Gestión de Pruebas
 @endwbs
 ```
 -->
 
-![your-UML-diagram-name](http://www.plantuml.com/plantuml/png/NP5DQiCm48NtEiMKxhn8IU8a18o9V-n2LrrqLxeOMuCZOaiWZHj2oQbwX5wiYfrYNAsUvdtlQK07nsZvN3aHERwq50klSuMDnGw-1C2YiKHwaBUJOdrghEcrp4nhB0pktIkDvd5wFYgcluHf9JYsHZT-SXLN4JtTdthW8tK47J9PXIA09CtWnLGEecWeZcCH1E-FIPulqzK7F9DZzVEjGH8aFPDcLMDzctWiW3Tq9rXESZM4Y_Ls6oRpyAir5whPk0bUYs3IY-NijfgmS9ARSRTzdkNbl3v3BPN4eTyZQPZiYiqSAJHR-bIESMIATB_UbV-txAdo_e6qzB_o2m00)
+![your-UML-diagram-name](http://www.plantuml.com/plantuml/png/NP31IiKm44Ntxoj6t7KXlDTMSDTQH73bmfrqCPbSCKXJIAQAt-Kd-6EELGmngvF9kPSaGrPE-kRouKoViO0MLgJ0X-Rn_CcvZZ7JU3tHtMfAOqFNYaSxqosoXi-FI1uqRegeGLY-9wOrzC3vXOu5JtjO14xwEdoVrdU8hhd8hU4VNnohtQbeNS5-h_SGXwwkdpZwuFcdtzu4VyMNjN8JDU4rPELVnvR8_rjkS7O-87hxhIy0)
 
 
 ## Test Journey
