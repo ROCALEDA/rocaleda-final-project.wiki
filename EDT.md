@@ -15,7 +15,7 @@ journey
       Sit down: 3: Camilo
 ```
 
-Test Flujo.
+# Test Diagrama de Flujo.
 
 ```mermaid
 flowchart TD
@@ -24,4 +24,19 @@ flowchart TD
     C -->|One| D[Laptop]
     C -->|Two| E[iPhone]
     C -->|Three| F[fa:fa-car Car]
+```
+
+# Test Diagrama de Secuencia
+
+```mermaid
+sequenceDiagram
+    participant dotcom
+    participant iframe
+    participant viewscreen
+    dotcom->>iframe: loads html w/ iframe url
+    iframe->>viewscreen: request template
+    viewscreen->>iframe: html & javascript
+    iframe->>dotcom: iframe ready
+    dotcom->>iframe: set mermaid data on iframe
+    iframe->>iframe: render mermaid
 ```
