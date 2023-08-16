@@ -6,7 +6,7 @@ journey
     section Sprint 1
       Make tea: 5: Roberto
       Go upstairs: 3: Camilo
-      Do work: 1: Me, Cat
+      Do work: 1: Roberto, Camilo
     section Sprint 2
       Go downstairs: 5: Daniela
       Sit down: 3: Cristian
