@@ -11,6 +11,6 @@ journey
       Go downstairs: 5: Daniela
       Sit down: 3: Cristian
     section Sprint 3
-      Go downstairs: 5: Me
-      Sit down: 3: Me
+      Go downstairs: 5: Roberto
+      Sit down: 3: Camilo
 ```
