@@ -66,3 +66,15 @@ classDiagram
       +run()
     }
 ```
+
+
+# UML
+
+```plantuml
+@startwbs
+* Initial node
+** Here is an example of single-line node
+**:Here is an example
+of multiline node;
+@endwbs
+```
