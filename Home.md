@@ -2,7 +2,7 @@
 
 ¡Bienvenid@s!
 
-Somos ROCALEDA, el Grupo 9 para el Proyecto Final de la Maestría de Ingeniería de Software MISO. Acá se recopilarán enlaces y documentos generados cada semana durante la etapa de planeación del proyecto.
+Somos ROCALEDA, el Grupo 9 para el Proyecto Final de la Maestría de Ingeniería de Software MISO. Acá se recopilarán enlaces y documentos generados cada semana durante la etapa de planeación del proyecto, es decir, el contenido del curso **Proyecto final 1**.
 
 ## Integrantes 
 
