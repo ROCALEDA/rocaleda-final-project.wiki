@@ -1,46 +1,4 @@
 # Estructura de División del Trabajo
 
-<!---
-```
-@startwbs
-!theme materia
-*[#fbb4ae] ABC Jobs
-**[#b3cde3] Gestión de Autenticación
-***[#b3cde3] Registrar persona
-**** Web
-**** Móvil
-***[#b3cde3] Registrar empresa Web
-***[#b3cde3] Inicio y Cierre de Sesión
-**** Web
-**** Móvil
-***[#b3cde3] Recuperar Contraseña
-**** Web
-**** Móvil
-***[#b3cde3] Verificación en dos pasos móvil 
-**[#ccebc5] Gestión de Proyectos
-***[#ccebc5] Crear un proyecto por parte de una empresa
-***[#ccebc5] Gestionar recursos de empresa
-***[#ccebc5] Definir y almacenar perfiles requeridos para proyectos
-***[#ccebc5] Registrar y gestionar la ficha de las personas de la empresa
-**[#decbe4] Gestión de Candidatos
-***[#decbe4] Buscar candidatos por criterio
-***[#decbe4] Seleccionar candidato para integrar a un equipo empresarial 
-***[#decbe4] Emparejar candidato con empresa
-***[#decbe4] Evaluar desempeño de candidato
-**[#fed9a6] Gestión de Entrevistas
-***[#fed9a6] Consultar entrevistas programadas 
-***[#fed9a6] Consultar resultado de entrevistas 
-***[#fed9a6] Notificar sobre entrevistas 
-***[#fed9a6] Programación de Entrevistas 
-**[#ffffcc] Gestión de Pruebas
-***[#ffffcc] Registrar resultado de prueba técnica de un candidato
-***[#ffffcc] Crear pruebas automáticas en la nube
-***[#ffffcc] Calificar prueba automáticamente
-***[#ffffcc] Consultar resultados de pruebas técnicas y psicológicas
-***[#ffffcc] Realizar prueba adaptativa
-@endwbs
-```
--->
-
-![your-UML-diagram-name](http://www.plantuml.com/plantuml/png/ZLD1RjH04Bpd5OEuvPg0n2t94Y6GG16Hu81oQBTxDuFi6TCztYZyXYD7b2VuOvJjsEjPDe0FqSIkggwgwJspH9hk2Zjwbcwb5bTJ4lLqTFpb-ReeJabktFd5ohsBW1pZPN72fPpSk3TYoNSFmPNYpjia8Nacxjy0ji1zb8stfAIk4RKOe8p7VPPYFBpl7hQ-UeeZTQDYDC0poDlWsKTtxrPULALtSIqsZV-dFhUDzFgh6337fFlrFxu-YVhr5DC9iaTp3Hd-rWFS3HKnIy4lyegkDDuBfuWIbv2L2boqmJMFtrqJ5PAQXaXjeAa2yFQbOm1NaKNX0F33qDUozi4hggAg9fOmNiNQLs9WVsiHQioXv9h3DkSBWSfc7bsHGnktXD4ustJ1Dlo_C0wXKhYGqxoI5ONIbpGFcp0NhJ7KUVuyTCBg4vp677ijbJ33pf8mHl4XoQQtJ7s_oEcRE7bIJvNBbIvhiEHhfiCnJ8mzy9Qg5j1I3D-nFH777N68l9Ro5RtC8r-6fBBrbWYPbo3ieRLLWgJi8Frj845D9SvFuLM6GzaxoCWvuKDCm-ggirZetv1NZqFvW6at9iF3lB_VhHHJgWamhqtkiXcmBdK_ES3IkEXPUxF6z0iPAUQeJR7kVYJG31dwDGjj8NiKgeQi4st9gX4yWn_iqdOsRVPfMFx6FCUgUzXu_ZCindvV32sfIPJybexE99HtXVq6)
+![your-UML-diagram-name](http://www.plantuml.com/plantuml/png/pLTDRXn73ztx5FpmxOm0XdyI83l_nB4T884W0SuYy89THOsfL1VRPFN8oWroZ2opo2BG4UPYcQwU6dGrUjgJNRGGe0OV-HvPV5LwRWartJRsu7_f8xK4BIPInWSFV_d_TTCyG_e0Brw-WXza7_9myl5TPCUo_xJ_rZnrdfxk0rr2y0HEeYLElUFTVQn3NWgg1qy1EfKxSccMukgZt3eqWghOHS18E4dd73Nkwm_mdRY-fPWafyJWC3ggGzxAJIQL51kyaO4SI7D3YRTYNu6I9MNdM28Pt87IfvwDarXMWe4zUgXJxdxlsA41mKUs9CgOWtlhKLc08dG14rwBjWXaJZRiyJHn62XWeWrdeftsrA3DQhvd6-GF0QXxYebSwXNNjP8vYgYy9gOmoPrP53IBfskEx0gPQyMMRaL_7Pg7RSCK4ra5oUERqhg3X4qWbLDCPY91Xvhe1wIdX26WdsFPQFUtm10N1dmG0_hSaN9EQV2f9-X8MquOOPjReI13wZwXGa3RY-zszucCite_fgphN6OcBMUQPysDT1nSRXg6yUpF6d9ns0NuFjD_Kf_-rpVafhlaoJNqRBzkMuoEibW4EWOjgfztrAHHEhJXY7fnTRbKmSg-9adS2MoBf5jg7hMx-oq7g70hayIRtX9wgG2JBkNvrVNgo4koFWmPR8pDx2PQHpLL_rv9J2g5upNvR_6RASTIisPwdCcx6V3jqiwNOubZiwuwvPZWSVxZcEb9dUX2oOwCQytJrcPwDV8zUnhtbRRiAJf6goKpgT81jFznRZQKGCNoi5EAdZrQ9Rc27bovIhYork185RtKd79FDl2uDlmtPEbeR7sYcDYXAyThY9q4NzA6BIdgiCac4LTZgEsK3E7dMKovlE3kqAUXzXNPoQAkxqXHnuE4WolamgU5bBlDe1DD61QolkpDeOB3tFj3A3ZbHEKEEGMzeiFqfdZeK166owkJebmPmsgcLqgeHxP3N86kmhBKN5x9zMhPNnQHApqgpFzRJLhdJ34fRTaIsafJ9MQBqZfSPQFOPeUWU0vQYzFDArVmixTfT9ClBXH5m2wieuxhuuxhOuVroV2km1RM_qbrFLQ43nTe9QuABcohtXGSfDsVBhBB4awaA2U-LC8-IRlx8x4RsneGOj_GIeR50TcKVOrT53lakEPDhxd9QxLAd09xbdPLspmhHWoxlmPjux5t0OslosJh5LpBb4ELDdt0mvKHi175G9Ojtz36P6t3SdgwLxHFo1xzgeOtg1WJ_uOARY0nNcuXupn19bivx0p_mZaoERpguuQz09RHd2x5CT5c97UtM9TZViml_0UoR6cBErJX_fq_rMjLPtgznT2ZWYVRGuOdQyNboolvj7vXBHlUYgG2FCVulfpbuX1VP_5adYeT5UWdISFHBWTqRjMwk__CxNAQMdbjHcUeFj-KJh4_q_Ch9glivpwmhc3PPSv4LHuHPqDO7zcFuWN4NA_oo0LKENyuQrTRYI_FjedR7LzlwzDuJpgnITfZnQ13oxyLeSKxKR1YPm-UK_ItZVq3)
 
