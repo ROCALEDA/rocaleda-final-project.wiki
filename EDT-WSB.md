@@ -34,12 +34,12 @@
 |3.3 Documento de arquitectura ajustado |
 |3.4 Versión final del prototipo|
 |3.5 Resultados finales de experimentación|
-|**4 Control **|
+|**4 Control**|
 |4.1 Documento final de arquitectura Proyecto I |
 |4.2 Historias de usuario detalladas del Sprint 1 del Proyecto 2|
 |4.3 Presentación del prototipo web/móvil final|
 |4.4 Video con evidencias|
-|**5 Cierre **|
+|**5 Cierre**|
 |5.1 Documento de lecciones aprendidas Proyecto I |
 |5.2 Showcase|
 |5.3 Plan de trabajo y tablero cerrados|
