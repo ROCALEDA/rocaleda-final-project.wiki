@@ -23,3 +23,5 @@
 #### Semana 8
 * [Entrega Semana 8](Entrega-semana-8)
 ----------
+#### Hechos de desempeño para el equipo
+* [Lista de hechos](Lista-hechos)
