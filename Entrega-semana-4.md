@@ -10,6 +10,6 @@ Se deja copia de la entrega compuesta por los enlaces a documentos y evidencias 
 
 * Estrategia de pruebas (sin cambios): [Aquí](https://uniandes-my.sharepoint.com/:b:/g/personal/ca_sanchezc12_uniandes_edu_co/EbWnjpkjJoBLszoU6qFCDLwBpF0r_Ry2cwRKlaqH0Ndq3A?e=OrBIdA)
 
-* Video con evidencias: [Aquí](https://uniandes-my.sharepoint.com/:v:/g/personal/ca_sanchezc12_uniandes_edu_co/EZT_4hIWOLBJmkj6tDlH_h4BcoREh5SlykzyjLceGxXtpA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=OgWm84)
+* Video con evidencias: [Voicethread](https://uniandes.voicethread.com/share/24147875/), [OneDrive](https://uniandes-my.sharepoint.com/:v:/g/personal/ca_sanchezc12_uniandes_edu_co/EZT_4hIWOLBJmkj6tDlH_h4BcoREh5SlykzyjLceGxXtpA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=OgWm84)
 
 * Tablero de trabajo: [Aquí](https://github.com/orgs/ROCALEDA/projects/1/views/1)
